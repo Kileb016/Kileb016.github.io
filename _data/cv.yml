@@ -97,4 +97,4 @@ cv:
     Interests:
       - name: Research
         icon: fa-solid fa-robot
-        keywords: "Autonomous Robotics, Robot Manipulation and Control, Computer Vision, Spatial Reasoning, Robot Localization"
+        keywords: "Autonomous Robotics, Robot Manipulation and Control, Computer Vision, Reinforcement Learning, Spatial Reasoning, Robot Localization"

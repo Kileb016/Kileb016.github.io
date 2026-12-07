@@ -25,8 +25,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an undergraduate in the School of Computer Science at Carnegie Mellon University (Class of 2028), concentrating in Machine Learning. I'm fascinated by how humans and machines perceive, interpret, and interact with the world.
+I'm a Class of 2028 student concentrating in Machine Learning. I'm fascinated by how humans and machines perceive, interpret, and interact with the world.
 
-My research interests are in **robotics** and **computer vision**: autonomous robotics, robot manipulation and control, spatial reasoning, and robot localization. My goal is to make robot and AI systems more capable and reliable so they can take on a wide range of real-world challenges.
-
-I've presented posters on reinforcement learning under realistic hardware constraints, diffusion model training for instruction-guided image editing, and reasoning-aware KV cache management for LLM serving. See my [CV](/cv/) for more.
+My research interests are in **robotics**, **computer vision**, and **reinforcement learning**: autonomous robotics, robot manipulation and control, spatial reasoning, and robot localization. My goal is to make robot and AI systems more capable and reliable so they can take on a wide range of real-world challenges.
