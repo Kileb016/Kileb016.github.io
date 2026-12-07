@@ -1,0 +1,98 @@
+cv:
+  name: Anthony Tan
+  label: Undergraduate Student, School of Computer Science
+  email: atan3@andrew.cmu.edu
+  location: Pittsburgh, PA
+  image: ""
+  summary: CMU SCS student fascinated by the world and how humans and machines interpret and interact with it. Eager to pursue research in Robotics and Computer Vision to enhance the capability and reliability of robot and AI systems, enabling them to effectively address a wide array of real-world challenges.
+
+  social_networks:
+    - network: GitHub
+      username: Kileb016
+
+  sections:
+    Education:
+      - institution: Carnegie Mellon University, School of Computer Science
+        location: Pittsburgh, PA
+        url: https://www.cs.cmu.edu/
+        area: Computer Science (Concentration in Machine Learning)
+        studyType: B.S.
+        start_date: 2024
+        end_date: 2028
+        score: "QPA: 4.0/4.0"
+        highlights:
+          - "Dean's List: Fall 2024, Spring 2025, Fall 2025, Spring 2026"
+
+    Poster Presentations:
+      - bullet: "**Analyzing Reinforcement Learning Algorithms Under Realistic Hardware Constraints.** <u>Tan, A.</u>, GV, K., Yaeger, N. Pittsburgh, USA, April 2026."
+      - bullet: "**Reasoning-Aware KV Cache Management for LLM Serving.** Lu, O.\\*, <u>Tan, A.</u>\\*, Yi, Z.\\* Pittsburgh, USA, May 2026."
+      - bullet: "**Optimizing Diffusion Model Training for Instruction-Guided Image Editing.** <u>Tan, A.</u>\\*, Robinson, M.\\*, Fang, S.\\* Pittsburgh, USA, December 2025."
+
+    Conference Presentations:
+      - bullet: "**Sparking The Next Generation: A Domino Effect Of Inspiration.** <u>Tan, A.</u>\\*, Xu, J.\\* International Youth Conference 8th Edition (IYC8), New York City, USA, September 2023."
+      - bullet: "**UREST: A Mobile App and Website Designed to Help People In Need Locate Critical Resources.** <u>Tan, A.</u>\\*, Xu, J.\\*, Cardarelli, R., Clopton, N. 64th ISI World Statistics Congress, Ottawa, Canada, July 2023."
+      - bullet: "**Passion Projects and Organization-Based Learning Opportunities For High-School Students.** <u>Tan, A.</u>\\*, Xu, J.\\*, Merges, K., Rajinikanth, A. ISTE Live Playground on Emerging Technologies in Education, Philadelphia, PA, June 2023."
+
+    Experience:
+      - company: Global NGO Executive Committee
+        position: Tech Lead
+        location: New York, NY
+        start_date: 2022-07
+        end_date: 2024-01
+        highlights:
+          - Led development on UREST, a mobile and web-based app helping refugees and people in need find critical resources.
+          - Implemented and optimized recommendation and filtering systems to surface the most relevant resources.
+          - Proposed and co-organized a global digital hackathon building projects toward the 17 UN Sustainable Development Goals.
+          - Designed and implemented a project-judge assignment tool that improved the fairness and scalability of hackathon judging.
+          - Demoed and presented projects at multiple international conferences.
+
+      - company: Education For All Coalition
+        position: Full-Stack Developer
+        location: Remote
+        start_date: 2022-11
+        end_date: 2023-02
+        highlights:
+          - Developed Journey, a mobile game promoting awareness of climate change and climate resilience.
+          - Created visual assets in Figma designed for global appeal and cross-cultural usability.
+          - Exhibited at the United Nations High-Level Finance Conference, Geneva, Switzerland, February 2023.
+
+    Honors and Awards:
+      - title: CMU SCS Dean's List
+        date: 2026
+        summary: Fall 2024, Spring 2025, Fall 2025, Spring 2026
+      - title: Union County Outstanding Scholar
+        date: 2024
+      - title: American Invitational Mathematics Exam (AIME) Qualification
+        date: 2024
+        summary: 2022, 2023, 2024
+      - title: American Computer Science League (ACSL) Finalist
+        date: 2023
+      - title: FIRST Tech Challenge (FTC) State Semifinal Qualification
+        date: 2023
+      - title: Presidential Volunteer Service Award, Gold
+        date: 2023
+      - title: USA Computing Olympiad (USACO), Silver Division
+        date: 2022
+
+    Relevant Coursework:
+      - label: Spring 2026
+        details: "10-403 Deep Reinforcement Learning; 16-831 Introduction to Robot Learning; 15-442 Machine Learning Systems; 10-301 Introduction to Machine Learning; 15-210 Parallel and Sequential Data Structures and Algorithms"
+      - label: Fall 2025
+        details: "10-423 Generative AI; 15-213 Introduction to Computer Systems; 15-259 Probability and Computing"
+      - label: Spring 2025
+        details: "11-485 Introduction to Deep Learning; 21-266 Vector Calculus for Computer Scientists; 15-251 Great Ideas in Theoretical Computer Science; 15-150 Principles of Functional Programming"
+      - label: Fall 2024
+        details: "21-241 Matrices and Linear Transformations; 15-151 Mathematical Foundations of Computer Science; 15-122 Principles of Imperative Computing"
+
+    Skills:
+      - name: Programming Languages
+        icon: fa-solid fa-code
+        keywords: "Python, C, C++, Java, SML/NJ"
+      - name: Platforms / Tools
+        icon: fa-solid fa-screwdriver-wrench
+        keywords: "React.js, React Native, Expo, Figma, Firebase, Git"
+
+    Interests:
+      - name: Research
+        icon: fa-solid fa-robot
+        keywords: "Autonomous Robotics, Robot Manipulation and Control, Computer Vision, Spatial Reasoning, Robot Localization"
