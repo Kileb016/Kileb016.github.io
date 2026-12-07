@@ -9,6 +9,8 @@ cv:
   social_networks:
     - network: GitHub
       username: Kileb016
+    - network: LinkedIn
+      username: anthony-tan-05889224a
 
   sections:
     Education:
